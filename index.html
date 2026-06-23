@@ -1,0 +1,1021 @@
+<!doctype html>
+<html class="no-js" lang="en">
+  <head>
+    <script>
+      (function() {
+        var lang = localStorage.getItem("nymphai_lang") || (navigator.language || navigator.userLanguage).substring(0, 2) || "en";
+        if (lang !== "it" && lang !== "en") lang = "en";
+        document.documentElement.lang = lang;
+      })();
+    </script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="">
+    <link rel="canonical" href="./">
+    <link rel="icon" type="image/png" href="assets/images/apple-touch-icon.png">
+    
+    <title>Nymphai Cosmetics | Donkey Milk Skincare</title>
+    <meta name="description" content="Donkey milk skincare treatments, clinically tested, gentle formulas for softer, nourished, and glowing skin every day. Discover the Dafne line.">
+
+    <meta property="og:site_name" content="Nymphai">
+    <meta property="og:url" content="./">
+    <meta property="og:title" content="Nymphai Cosmetics | Donkey Milk Skincare">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Donkey milk skincare treatments, clinically tested, gentle formulas for softer, nourished, and glowing skin every day. Discover the Dafne line.">
+    <meta property="og:image" content="assets/images/og-image_fa5975eb-c55d-492a-ad6c-48dfe811b1fd.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nymphai Cosmetics | Donkey Milk Skincare">
+    <meta name="twitter:description" content="Donkey milk skincare treatments, clinically tested, gentle formulas for softer, nourished, and glowing skin every day. Discover the Dafne line.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://use.typekit.net" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap">
+    <link rel="stylesheet" href="https://use.typekit.net/urz8pai.css">
+
+    <!-- Stylesheets -->
+    <link href="assets/css/base.css?v=1.0.1" rel="stylesheet" type="text/css" media="all">
+    <link href="assets/css/main.css?v=1.0.1" rel="stylesheet" type="text/css" media="all">
+
+    <script>
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    </script>
+
+    <!-- Nymphai assets config -->
+    <script>
+      window.__NYMPHAI_ASSETS__ = {
+        preloaderCrema: "assets/images/crema.webp",
+        preloaderDonne: "assets/images/donne.webp",
+        preloaderLatte: "assets/images/latte.webp",
+        logoNymphai: "assets/images/logo-nymphai.svg",
+        splineScene: "assets/models/scene.splinecode"
+      };
+      
+      // Initial slides configuration for 3D container
+      window.__NYMPHAI_SLIDES__ = [
+        {
+          canvasId: "spline-canvas-1",
+          scene: "assets/models/scene.splinecode",
+          scaleMultiplier: 1
+        },
+        {
+          canvasId: "spline-canvas-2",
+          scene: "assets/models/scene.splinecode",
+          scaleMultiplier: 1
+        },
+        {
+          canvasId: "spline-canvas-3",
+          scene: "assets/models/scene.splinecode",
+          scaleMultiplier: 1
+        }
+      ];
+    </script>
+  </head>
+<body class="page-index page-home">
+
+    <!-- PRELOADER (solo homepage) --><div class="preloader" id="preloader">
+      <h2 class="preloader__heading">
+        <span class="preloader__word" id="preword1">nymphai</span>
+        <img class="preloader__img" id="preloader-img" src="assets/images/crema.webp" alt="">
+        <span class="preloader__word" id="preword2">cosmetics</span>
+      </h2>
+    </div><!-- Canvas 3D Spline — solo pagine prodotto --><!-- Cursor -->
+    <div id="cursor" class="Cursor" aria-hidden="true">
+      <div class="Cursor__ring"></div>
+      <div class="Cursor__dot"></div>
+    </div>
+
+    <!-- Burger -->
+    <button class="dett-burger" id="dett-burger" aria-label="Open menu" aria-expanded="false">
+      <span class="dett-burger__bar"></span>
+      <span class="dett-burger__bar"></span>
+    </button>
+
+    <!-- Navigation — dynamic via Admin > Navigation > Main menu --><!-- Menu mobile — Admin > Navigation > mobile-menu (fallback: main-menu) --><nav class="dett-nav">
+      <a href=""
+         class="dett-nav__link dett-nav__link--left">
+        Home
+      </a>
+      <a href="" class="dett-nav__logo">
+        <img src="assets/images/logo-nymphai.svg" alt="NYMPHAI">
+      </a><div class="dett-nav__prodotti-wrap">
+        <button class="dett-nav__link dett-nav__link--right dett-nav__prodotti-btn"
+                aria-expanded="false" aria-controls="prodotti-dropdown">Products</button>
+
+        <div class="prodotti-dropdown" id="prodotti-dropdown" aria-hidden="true" inert><ul class="prodotti-dropdown__list"><li class="prodotti-dropdown__item">
+                        <a href="products/crema-viso-hidra-lift" class="prodotti-dropdown__link">
+                          <span class="prodotti-dropdown__drop" aria-hidden="true">
+          <svg width="14" height="20" viewBox="0 0 14 20" fill="none" overflow="visible">
+            <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z"
+                  stroke="currentColor" stroke-width="1.2" class="prodotti-dropdown__drop-outline"/>
+            <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z"
+                  fill="currentColor" class="prodotti-dropdown__drop-fill"/>
+          </svg>
+        </span>Hidra Lift Face Cream
+                        </a>
+                      </li><li class="prodotti-dropdown__item">
+                        <a href="products/crema-viso-comfort" class="prodotti-dropdown__link">
+                          <span class="prodotti-dropdown__drop" aria-hidden="true">
+          <svg width="14" height="20" viewBox="0 0 14 20" fill="none" overflow="visible">
+            <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z"
+                  stroke="currentColor" stroke-width="1.2" class="prodotti-dropdown__drop-outline"/>
+            <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z"
+                  fill="currentColor" class="prodotti-dropdown__drop-fill"/>
+          </svg>
+        </span>Comfort Face Cream
+                        </a>
+                      </li><li class="prodotti-dropdown__item">
+                        <a href="products/siero-viso-illuminante" class="prodotti-dropdown__link">
+                          <span class="prodotti-dropdown__drop" aria-hidden="true">
+          <svg width="14" height="20" viewBox="0 0 14 20" fill="none" overflow="visible">
+            <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z"
+                  stroke="currentColor" stroke-width="1.2" class="prodotti-dropdown__drop-outline"/>
+            <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z"
+                  fill="currentColor" class="prodotti-dropdown__drop-fill"/>
+          </svg>
+        </span>Illuminating Face Serum
+                        </a>
+                      </li></ul>
+                  <div class="prodotti-dropdown__sep"></div>
+                  <a href="pages/linee" class="prodotti-dropdown__linea">
+                    Dafne Line
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                      <path d="M1.5 6h9M7 2.5l3.5 3.5L7 9.5" stroke="currentColor" stroke-width="1.1"
+                            stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </a></div>
+      </div>
+
+      <div class="dett-nav__right-mobile">
+        <a href="cart" class="dett-nav__mobile-link" aria-label="Cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="dett-cart-count" aria-hidden="true">0</span>
+        </a>
+        <div class="lang-menu">
+          <div class="lang-menu__active">EN <span class="lang-menu__arrow">▾</span></div>
+          <div class="lang-menu__dropdown"><form method="post" action="/localization" id="localization_form" accept-charset="UTF-8" class="shopify-localization-form" enctype="multipart/form-data"><input type="hidden" name="form_type" value="localization" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="_method" value="put" /><input type="hidden" name="return_to" value="/" /><button type="submit" name="locale_code" value="it" class="lang-menu__option">IT</button><button type="submit" name="locale_code" value="en" class="lang-menu__option">EN</button></form></div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="dett-hero__bottom">
+      <a href="pages/brand"
+         class="dett-hero__bottom-link">
+        Brand
+      </a>
+      <div class="dett-hero__bottom-right">
+        <a href="cart" class="dett-hero__bottom-link dett-hero__cart-link">Cart<span class="dett-cart-count" aria-live="polite">0</span>
+        </a>
+        <span class="dett-hero__bottom-sep">|</span><form method="post" action="/localization" id="localization_form" accept-charset="UTF-8" class="lang-switcher" enctype="multipart/form-data"><input type="hidden" name="form_type" value="localization" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="_method" value="put" /><input type="hidden" name="return_to" value="/" /><button type="submit" name="locale_code" value="it"
+                    class="lang-btn dett-hero__bottom-link">IT</button><span class="lang-sep dett-hero__bottom-sep">·</span><button type="submit" name="locale_code" value="en"
+                    class="lang-btn dett-hero__bottom-link is-active">EN</button></form></div>
+    </div>
+
+    <!-- Menu overlay — links dal Main menu in Admin > Navigation -->
+    <div class="dett-menu-overlay" id="dett-menu-overlay" aria-hidden="true" inert>
+      <div class="dett-menu-overlay__bg"></div>
+      <div class="dett-menu-overlay__content"><ul class="dett-menu-overlay__links"><li class="dett-menu-overlay__item">
+              <a href="" class="dett-menu-overlay__link">Home</a></li><li class="dett-menu-overlay__item">
+              <a href="pages/linee" class="dett-menu-overlay__link">Products</a><div class="overlay-sub"><a href="products/crema-viso-hidra-lift" class="overlay-sub__link"><span class="overlay-sub__drop" aria-hidden="true">
+            <svg width="9" height="13" viewBox="0 0 14 20" fill="none" overflow="visible">
+              <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z" stroke="currentColor" stroke-width="1.4" class="overlay-sub__drop-outline"/>
+              <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z" fill="currentColor" class="overlay-sub__drop-fill"/>
+            </svg>
+          </span>Hidra Lift Face Cream</a><a href="products/crema-viso-comfort" class="overlay-sub__link"><span class="overlay-sub__drop" aria-hidden="true">
+            <svg width="9" height="13" viewBox="0 0 14 20" fill="none" overflow="visible">
+              <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z" stroke="currentColor" stroke-width="1.4" class="overlay-sub__drop-outline"/>
+              <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z" fill="currentColor" class="overlay-sub__drop-fill"/>
+            </svg>
+          </span>Comfort Face Cream</a><a href="products/siero-viso-illuminante" class="overlay-sub__link"><span class="overlay-sub__drop" aria-hidden="true">
+            <svg width="9" height="13" viewBox="0 0 14 20" fill="none" overflow="visible">
+              <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z" stroke="currentColor" stroke-width="1.4" class="overlay-sub__drop-outline"/>
+              <path d="M7 0C7 0 0 8.5 0 13a7 7 0 1 0 14 0C14 8.5 7 0 7 0z" fill="currentColor" class="overlay-sub__drop-fill"/>
+            </svg>
+          </span>Illuminating Face Serum</a><a href="pages/linee" class="overlay-sub__linea">Dafne Line&nbsp;→</a></div></li><li class="dett-menu-overlay__item">
+              <a href="pages/brand" class="dett-menu-overlay__link">Brand</a></li><li class="dett-menu-overlay__item">
+              <a href="pages/contatti" class="dett-menu-overlay__link">Contacts</a></li></ul>
+        <div class="dett-menu-overlay__bottom">
+          <div class="dett-menu-overlay__about">
+            <span class="dett-menu-overlay__bottom-label">Brand</span>
+            <p class="dett-menu-overlay__about-text">Nymphai Cosmetics was born from a passion for natural beauty. Innovative formulations with selected ingredients for skin well-being.</p>
+          </div>
+          <div class="dett-menu-overlay__contact">
+            <span class="dett-menu-overlay__bottom-label">Contacts</span><a href="tel:+393333498757" class="dett-menu-overlay__contact-link">+39 333 3498757</a><a href="mailto:info@nymphaiscosmetics.com" class="dett-menu-overlay__contact-link">info@nymphaiscosmetics.com</a></div>
+          <div class="dett-menu-overlay__social">
+            <span class="dett-menu-overlay__bottom-label">Social</span>
+            <div class="dett-menu-overlay__social-icons"><a href="https://www.facebook.com/nymphaicosmetics/" class="dett-menu-overlay__social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a><a href="https://www.instagram.com/nymphaicosmetics" class="dett-menu-overlay__social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a></div>
+          </div>
+        </div>
+      </div>
+      <div class="dett-menu-overlay__image"><img src="assets/images/donna-crema-viso-288w.png" alt="Nymphai Cosmetics"></div>
+    </div>
+
+    <main id="MainContent" role="main">
+      <div id="shopify-section-template--30266440450380__nymphai-hero" class="shopify-section"><section class="slideshow-hero" id="hero">
+  <h1 class="sr-only">Nymphai Cosmetics — Donkey milk cosmetics</h1>
+  <div class="slideshow" data-slideshow="container">
+
+    <!-- SLIDE 1 -->
+    <div class="slide" data-slideshow="slide">
+      <div class="slide_center-wrap" data-slideshow="slide-center-wrap"><video autoplay muted loop playsinline poster="assets/images/biondina-poster.jpg" class="promo-centro foto1">
+            <source src="assets/video/biondina.mp4" type="video/mp4">
+          </video></div>
+
+      <div class="slide_left-wrap" data-slideshow="slide-left-wrap">
+        <div class="slide_image-wrap"><picture><source type="image/webp" srcset="assets/images/siero-viso-biondina-1024w.webp"><img src="assets/images/siero-viso-biondina-1440w.jpg" alt="Nymphai Illuminating Face Serum" draggable="false" loading="eager" sizes="(orientation: portrait) 100vw, 50vw"></picture></div>
+        <div class="slide_content">
+          <div class="slide_content-heading-wrap">
+            <div class="slide_content-heading" data-slideshow="slide-left-heading">Face Serum</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide_right-wrap" data-slideshow="slide-right-wrap">
+        <div class="slide_image-wrap"><picture><source type="image/webp" srcset="assets/images/biondina-1024w.webp"><img src="assets/images/biondina-1440w.jpg" alt="Woman with glowing skin" draggable="false" loading="lazy" sizes="(orientation: portrait) 100vw, 50vw"></picture></div>
+        <div class="slide_content inverse">
+          <div class="slide_content-heading-wrap">
+            <div class="slide_content-heading" data-slideshow="slide-right-heading">Illuminating</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide_explore-container" data-slideshow="slide-explore-container">
+        <a href="products/siero-viso-illuminante" class="slide_explore-cta">EXPLORE<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line x1="1.5" y1="11.5" x2="11.5" y2="1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M5.5 1.5 H11.5 V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide" data-slideshow="slide">
+      <div class="slide_center-wrap" data-slideshow="slide-center-wrap"><video autoplay muted loop playsinline poster="assets/images/vecchia-poster.jpg" class="promo-centro foto2">
+            <source src="assets/video/vecchia.mp4" type="video/mp4">
+          </video></div>
+
+      <div class="slide_left-wrap" data-slideshow="slide-left-wrap">
+        <div class="slide_image-wrap"><picture><source type="image/webp" srcset="assets/images/vecchia-1024w.webp"><img src="assets/images/vecchia-1440w.jpg" alt="Mature woman with well-cared skin" draggable="false" loading="lazy" sizes="(orientation: portrait) 100vw, 50vw"></picture></div>
+        <div class="slide_content inverse">
+          <div class="slide_content-heading-wrap">
+            <div class="slide_content-heading" data-slideshow="slide-left-heading">Face Cream</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide_right-wrap" data-slideshow="slide-right-wrap">
+        <div class="slide_image-wrap"><picture><source type="image/webp" srcset="assets/images/prodotto-vecchia-1024w.webp"><img src="assets/images/prodotto-vecchia-1440w.jpg" alt="Nymphai Hidra Lift Face Cream" draggable="false" loading="lazy" sizes="(orientation: portrait) 100vw, 50vw"></picture></div>
+        <div class="slide_content">
+          <div class="slide_content-heading-wrap">
+            <div class="slide_content-heading" data-slideshow="slide-right-heading">Hidra Lift</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide_explore-container" data-slideshow="slide-explore-container">
+        <a href="products/crema-viso-hidra-lift" class="slide_explore-cta">EXPLORE<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line x1="1.5" y1="11.5" x2="11.5" y2="1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M5.5 1.5 H11.5 V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="slide" data-slideshow="slide">
+      <div class="slide_center-wrap" data-slideshow="slide-center-wrap"><video autoplay muted loop playsinline poster="assets/images/moretta-poster.jpg" class="promo-centro">
+            <source src="assets/video/moretta.mp4" type="video/mp4">
+          </video></div>
+
+      <div class="slide_left-wrap" data-slideshow="slide-left-wrap">
+        <div class="slide_image-wrap"><picture><source type="image/webp" srcset="assets/images/crema-viso-1024w.webp"><img src="assets/images/crema-viso-1440w.jpg" alt="Nymphai Comfort Face Cream" draggable="false" loading="lazy" sizes="(orientation: portrait) 100vw, 50vw"></picture></div>
+        <div class="slide_content">
+          <div class="slide_content-heading-wrap">
+            <div class="slide_content-heading" data-slideshow="slide-left-heading">Face Cream</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide_right-wrap" data-slideshow="slide-right-wrap">
+        <div class="slide_image-wrap"><img src="assets/images/moretta.png" alt="Comfort" draggable="false" loading="lazy"></div>
+        <div class="slide_content inverse">
+          <div class="slide_content-heading-wrap">
+            <div class="slide_content-heading" data-slideshow="slide-right-heading">Comfort</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide_explore-container" data-slideshow="slide-explore-container">
+        <a href="products/crema-viso-comfort" class="slide_explore-cta">EXPLORE<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line x1="1.5" y1="11.5" x2="11.5" y2="1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M5.5 1.5 H11.5 V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Mobile hero UI -->
+  <div class="hero-mobile-ui">
+    <div class="hero-mobile__bg-layers"></div>
+    <div class="hero-mobile__counter">
+      <span class="hero-mobile__num">01</span> / 03
+      <svg width="40" height="12" viewBox="0 0 40 12">
+        <line x1="0" y1="6" x2="34" y2="6" stroke="#fff" stroke-width="1"/>
+        <polyline points="30,1 36,6 30,11" fill="none" stroke="#fff" stroke-width="1"/>
+      </svg>
+    </div>
+    <div class="hero-mobile__cards-wrap">
+      <div class="hero-mobile__cards-track">
+        <div class="hero-mobile__card" data-slide-index="0">
+          <div class="hero-mobile__card-info">
+            <h3>Illuminating<br>Face Serum</h3>
+            <a class="hero-mobile__card-cta" href="products/siero-viso-illuminante">EXPLORE</a>
+          </div>
+          <div class="hero-mobile__card-thumb"><video autoplay muted loop playsinline poster="assets/images/biondina-poster.jpg">
+                <source src="assets/video/biondina.mp4" type="video/mp4">
+              </video></div>
+        </div>
+        <div class="hero-mobile__card" data-slide-index="1">
+          <div class="hero-mobile__card-info">
+            <h3>Hidra Lift<br>Face Cream</h3>
+            <a class="hero-mobile__card-cta" href="products/crema-viso-hidra-lift">EXPLORE</a>
+          </div>
+          <div class="hero-mobile__card-thumb"><video autoplay muted loop playsinline poster="assets/images/vecchia-poster.jpg">
+                <source src="assets/video/vecchia.mp4" type="video/mp4">
+              </video></div>
+        </div>
+        <div class="hero-mobile__card" data-slide-index="2">
+          <div class="hero-mobile__card-info">
+            <h3>Comfort<br>Face Cream</h3>
+            <a class="hero-mobile__card-cta" href="products/crema-viso-comfort">EXPLORE</a>
+          </div>
+          <div class="hero-mobile__card-thumb"><video autoplay muted loop playsinline poster="assets/images/moretta-poster.jpg">
+                <source src="assets/video/moretta.mp4" type="video/mp4">
+              </video></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-mobile__scrolldown">Scroll down</div>
+  </div>
+
+</section>
+
+
+</div><div id="shopify-section-template--30266440450380__nymphai-brand" class="shopify-section"><section id="brand">
+  <div class="brand__scene">
+
+    <h2 class="brand__title">
+      <span class="brand__title-left">Nymphai</span>
+      <span class="brand__title-right">Cosmetics</span>
+    </h2>
+
+    <div class="brand__media">
+      <div class="brand__media-back"><img src="assets/images/prodotti-1920w.jpg" alt="Complete product line Nymphai Cosmetics" loading="lazy" sizes="100vw"></div>
+    </div>
+
+    <div class="brand__images"><!-- fallback: nessun block configurato, usa le immagini di default --><img src="assets/images/dafne-bagno-283w.png" alt="Beauty ritual inspired by Dafne" loading="lazy" sizes="(max-width: 768px) 20vw, 10vw">
+        <img src="assets/images/latte-512w.jpg" alt="Donkey milk" loading="lazy" sizes="(max-width: 768px) 20vw, 10vw">
+        <img src="assets/images/dafne-01-294w.png" alt="Dafne statue, brand inspiration" loading="lazy" sizes="(max-width: 768px) 20vw, 10vw">
+        <img src="assets/images/donne-512w.jpg" alt="Women with radiant and natural skin" loading="lazy" sizes="(max-width: 768px) 20vw, 10vw">
+        <img src="assets/images/crema-massa-384w.png" alt="Creamy texture of Nymphai products" loading="lazy" sizes="(max-width: 768px) 20vw, 10vw">
+        <img src="assets/images/prodotti-cosmesi-512w.jpg" alt="Nymphai Cosmetics products from the Dafne Line" loading="lazy" sizes="(max-width: 768px) 20vw, 10vw">
+        <img src="assets/images/capitello-293w.png" alt="Classical capital architectural detail" loading="lazy" sizes="(max-width: 768px) 20vw, 10vw">
+        <img src="assets/images/donna-crema-viso-288w.png" alt="Woman applying natural face cream" loading="lazy" sizes="(max-width: 768px) 20vw, 10vw">
+        <img src="assets/images/crema-massa-384w.png" alt="Face cream silky texture" loading="lazy" sizes="(max-width: 768px) 20vw, 10vw">
+        <img src="assets/images/fiori-260w.png" alt="Flowers, natural cosmetic ingredients" loading="lazy" sizes="(max-width: 768px) 20vw, 10vw"></div>
+
+    <a class="brand__cta"
+       href="pages/linee">
+      <span>Discover the line</span>
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+        <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+
+  </div>
+</section>
+
+
+</div><div id="shopify-section-template--30266440450380__nymphai-linea-story" class="shopify-section"><section id="linea-story">
+  <div class="linea-story__inner">
+
+    <h2 class="linea-story__type" data-linea>
+      Dafne, the first chapter;<br>
+      skin that transforms<br>
+      <span class="linea-story__expand">
+        <span class="linea-story__text-before">with a</span>
+        <span class="linea-story__pill">
+          <span class="linea-story__pill-inner" style="background-image: url(assets/images/dafne-bianco.webp
+);"></span>
+        </span>
+        <span class="linea-story__text-after linea-story__anim">daily</span>
+      </span>
+      <br>
+      gesture, and blooms again.
+    </h2>
+
+    <div class="linea-story__copy">
+      <p>The Dafne line is born as the first chapter of a daily transformation ritual. A clinically tested cosmetic line with clinically studied formulas designed to nourish, regenerate, and protect your skin over time.</p>
+      <p>Donkey milk, the heart of the formulation, is combined with scientifically selected active ingredients such as collagen, hyaluronic acid, and vitamin E, to respect even the most sensitive skin and guide it, day after day, towards a new bloom.</p>
+    </div>
+
+    <div class="linea-story__title" aria-hidden="true">Dafne</div>
+
+  </div>
+</section>
+
+
+</div><div id="shopify-section-template--30266440450380__nymphai-prodotti" class="shopify-section"><canvas id="spline-canvas-1" class="spline-3d" aria-hidden="true" role="presentation"></canvas><canvas id="spline-canvas-2" class="spline-3d" aria-hidden="true" role="presentation"></canvas><canvas id="spline-canvas-3" class="spline-3d" aria-hidden="true" role="presentation"></canvas><script>
+window.__NYMPHAI_SLIDES__ = [{
+    canvasId: 'spline-canvas-1',
+    scene:'assets/models/scene-comfort.splinecode'},
+{
+    canvasId: 'spline-canvas-2',
+    scene:'assets/models/scene-illuminante.splinecode'},
+{
+    canvasId: 'spline-canvas-3',
+    scene:'assets/models/scene-hidralift.splinecode'}
+];
+</script>
+
+<div id="prodotti-wrap">
+<section id="prodotti"><div class="prodotti__bg prodotti__bg--1" style="background-color: #9fb4c0;"></div><div class="prodotti__bg prodotti__bg--2" style="background-color: #9fb4c0;"></div><div class="prodotti__bg prodotti__bg--3" style="background-color: #9fb4c0;"></div><div class="prodotti__bg-static"><img src="assets/images/moretta-sfondo-600w.webp" alt="" class="prodotti__bg-img" loading="lazy"><img src="assets/images/ragazza-sfondo.png" alt="" class="prodotti__bg-img" loading="lazy"><img src="assets/images/vecchia-sfondo.png" alt="" class="prodotti__bg-img" loading="lazy"></div><div class="prodotti__track"><div class="prodotti__slide"><img src="assets/images/prodotto-3d-mobile.webp" alt="Comfort Face Cream" class="prodotti__bottle-img" draggable="false" loading="lazy"><div class="prodotti__slide-info">
+            <span class="prodotti__label">Dafne Line</span>
+            <h3 class="prodotti__name">Comfort Face Cream</h3>
+            <div class="prodotti__price">€32.90</div>
+            <a href="products/crema-viso-comfort" class="prodotti__explore-cta">EXPLORE<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line x1="1.5" y1="11.5" x2="11.5" y2="1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M5.5 1.5 H11.5 V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="info-testo">
+              <p class="prodotti__tagline">Donkey Milk Face Cream + Vitamin E</p>
+              <p class="prodotti__desc">The Donkey Milk Face Cream + Vitamin E is not a simple moisturizer: it is a complete daily treatment that works on multiple levels.</p>
+            </div>
+          </div>
+          <a href="products/crema-viso-comfort" class="prodotti__img-overlay" aria-label="Discover Comfort Face Cream"></a>
+        </div><div class="prodotti__slide"><img src="assets/images/siero-viso-mobile.png" alt="Illuminating Face Serum" class="prodotti__bottle-img" draggable="false" loading="lazy"><div class="prodotti__slide-info">
+            <span class="prodotti__label">Dafne Line</span>
+            <h3 class="prodotti__name">Illuminating Face Serum</h3>
+            <div class="prodotti__price">€35.90</div>
+            <a href="products/siero-viso-illuminante" class="prodotti__explore-cta">EXPLORE<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line x1="1.5" y1="11.5" x2="11.5" y2="1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M5.5 1.5 H11.5 V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="info-testo">
+              <p class="prodotti__tagline">The DAFNE Illuminating Face Serum is the concentrate that gives energy and radiance to the complexion.</p>
+              <p class="prodotti__desc">The DAFNE Illuminating Face Serum is the concentrate that gives energy and radiance to the complexion. A lightweight yet rich treatment, capable of evening out, smoothing, and...</p>
+            </div>
+          </div>
+          <a href="products/siero-viso-illuminante" class="prodotti__img-overlay" aria-label="Discover Illuminating Face Serum"></a>
+        </div><div class="prodotti__slide"><img src="assets/images/acido-mobile.png" alt="Hidra Lift Face Cream" class="prodotti__bottle-img" draggable="false" loading="lazy"><div class="prodotti__slide-info">
+            <span class="prodotti__label">Dafne Line</span>
+            <h3 class="prodotti__name">Hidra Lift Face Cream</h3>
+            <div class="prodotti__price">€37.90</div>
+            <a href="products/crema-viso-hidra-lift" class="prodotti__explore-cta">EXPLORE<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line x1="1.5" y1="11.5" x2="11.5" y2="1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M5.5 1.5 H11.5 V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="info-testo">
+              <p class="prodotti__tagline">Donkey milk face cream + hyaluronic acid + collagen</p>
+              <p class="prodotti__desc">The treatment designed for those who want visibly more hydrated, firm, and radiant skin. It combines the gentleness of donkey milk with the strength of two...</p>
+            </div>
+          </div>
+          <a href="products/crema-viso-hidra-lift" class="prodotti__img-overlay" aria-label="Discover Hidra Lift Face Cream"></a>
+        </div></div><div class="prodotti__indicator">
+    <span class="prodotti__indicator-num">01</span>
+    &nbsp;/&nbsp;03
+  </div><div class="prodotti__previews"><div class="prodotti__preview prodotti__preview--active" data-slide="0">
+          <div class="prodotti__preview-img"><img src="assets/images/prodotto-3d-mobile.webp" alt="Comfort Face Cream" loading="lazy"></div>
+          <span class="prodotti__preview-label">Face Cream</span>
+        </div><div class="prodotti__preview" data-slide="1">
+          <div class="prodotti__preview-img"><img src="assets/images/siero-viso-mobile.png" alt="Illuminating Face Serum" loading="lazy"></div>
+          <span class="prodotti__preview-label">Face Serum</span>
+        </div><div class="prodotti__preview" data-slide="2">
+          <div class="prodotti__preview-img"><img src="assets/images/acido-mobile.png" alt="Hidra Lift Face Cream" loading="lazy"></div>
+          <span class="prodotti__preview-label">Face Cream</span>
+        </div></div>
+
+</section>
+</div>
+
+
+</div><div id="shopify-section-template--30266440450380__nymphai-lines" class="shopify-section"><section id="lines-section">
+  <div class="lines-grid">
+
+    <div class="lines-grid__row lines-grid__row--1">
+      <span class="lines-grid__text lines-oh"><span data-direction="top">Clinically</span></span>
+      <span class="lines-grid__text lines-oh"><span data-direction="right">tested</span></span>
+      <span class="lines-slot lines-slot--1" aria-hidden="true">
+        <div class="lines-grid__image lines-grid__image--1">
+          <div class="lines-grid__image-inner" data-direction="right"
+            style="background-image:url(assets/images/immagine-pelle.webp
+)"></div>
+        </div>
+      </span>
+      <span class="lines-grid__text lines-oh"><span data-direction="bottom">cosmetics</span></span>
+    </div>
+
+    <div class="lines-grid__row lines-grid__row--2">
+      <span class="lines-slot lines-slot--2" aria-hidden="true">
+        <div class="lines-grid__image lines-grid__image--2">
+          <div class="lines-grid__image-inner" data-direction="left"
+            style="background-image:url(assets/images/donne-che-ridono.webp
+);background-position:center center"></div>
+        </div>
+      </span>
+      <span class="lines-grid__text lines-oh"><span data-direction="left">High-performance</span></span>
+      <span class="lines-grid__text lines-oh"><span data-direction="right">formulas</span></span>
+    </div>
+
+    <div class="lines-grid__row lines-grid__row--3">
+      <span class="lines-grid__text lines-oh"><span data-direction="bottom">Donkey</span></span>
+      <span class="lines-slot lines-slot--3" aria-hidden="true">
+        <div class="lines-grid__image lines-grid__image--3">
+          <div class="lines-grid__image-inner" data-direction="right"
+            style="background-image:url(assets/images/latte-detergente.webp
+)"></div>
+        </div>
+      </span>
+      <span class="lines-grid__text lines-oh"><span data-direction="top">milk</span></span>
+    </div>
+
+  </div>
+
+  <div class="lines-content-wrap">
+
+    <!-- Panel 1 -->
+    <div class="lines-content">
+      <div class="lines-content__row lines-content__row--image"></div>
+      <div class="lines-content__row lines-content__row--text">
+        <div class="lines-content__title-wrap">
+          <h2 class="lines-content__title">
+            <span class="lines-oh"><span>Clinically</span></span><br>
+            <span class="lines-oh"><span>Tested Cosmetics</span></span>
+          </h2>
+          <p class="lines-content__desc"><span class="lines-oh"><span>The efficacy of our treatments is guaranteed by rigorous clinical tests and patch tests on sensitive skin. A scientific safety that transforms every beauty ritual into a gesture of pure, conscious well-being.</span></span></p>
+        </div>
+        <span class="lines-content__number"><span class="lines-oh"><span>1</span></span></span>
+        <button class="lines-content__back" aria-label="Go back">
+          <svg viewBox="0 0 50 9" aria-hidden="true"><path d="m0 4.5 5-3m-5 3 5 3m45-3h-77"/></svg>
+        </button>
+        <div class="lines-content__meta">
+          <span class="lines-content__meta-text"><span class="lines-oh"><span>Safety</span></span></span>
+          <span class="lines-content__meta-text lines-content__meta-text--center"><span class="lines-oh"><span>Certified Quality</span></span></span>
+          <span class="lines-content__meta-text"><span class="lines-oh"><span>Made in Italy</span></span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel 2 -->
+    <div class="lines-content">
+      <div class="lines-content__row lines-content__row--image"></div>
+      <div class="lines-content__row lines-content__row--text">
+        <div class="lines-content__title-wrap">
+          <h2 class="lines-content__title">
+            <span class="lines-oh"><span>High-Performance</span></span><br>
+            <span class="lines-oh"><span>Formulas</span></span>
+          </h2>
+          <p class="lines-content__desc"><span class="lines-oh"><span>Research and innovation merge into light, silky textures enriched with Collagen, Hyaluronic Acid, and Vitamin E. A synergy of active ingredients studied to regenerate the skin and counter the signs of aging.</span></span></p>
+        </div>
+        <span class="lines-content__number"><span class="lines-oh"><span>2</span></span></span>
+        <button class="lines-content__back" aria-label="Go back">
+          <svg viewBox="0 0 50 9" aria-hidden="true"><path d="m0 4.5 5-3m-5 3 5 3m45-3h-77"/></svg>
+        </button>
+        <div class="lines-content__meta">
+          <span class="lines-content__meta-text"><span class="lines-oh"><span>Efficacy</span></span></span>
+          <span class="lines-content__meta-text lines-content__meta-text--center"><span class="lines-oh"><span>Visible Results</span></span></span>
+          <span class="lines-content__meta-text"><span class="lines-oh"><span>Innovation</span></span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel 3 -->
+    <div class="lines-content">
+      <div class="lines-content__row lines-content__row--image"></div>
+      <div class="lines-content__row lines-content__row--text">
+        <div class="lines-content__title-wrap">
+          <h2 class="lines-content__title">
+            <span class="lines-oh"><span>Donkey</span></span><br>
+            <span class="lines-oh"><span>Milk</span></span>
+          </h2>
+          <p class="lines-content__desc"><span class="lines-oh"><span>White gold of cosmetics, donkey milk is the beating heart of our formulas. An ancestral ingredient, rich in vitamins and nutrients, that gives the skin deep hydration and timeless radiance.</span></span></p>
+        </div>
+        <span class="lines-content__number"><span class="lines-oh"><span>3</span></span></span>
+        <button class="lines-content__back" aria-label="Go back">
+          <svg viewBox="0 0 50 9" aria-hidden="true"><path d="m0 4.5 5-3m-5 3 5 3m45-3h-77"/></svg>
+        </button>
+        <div class="lines-content__meta">
+          <span class="lines-content__meta-text"><span class="lines-oh"><span>Natural</span></span></span>
+          <span class="lines-content__meta-text lines-content__meta-text--center"><span class="lines-oh"><span>Precious Ingredient</span></span></span>
+          <span class="lines-content__meta-text"><span class="lines-oh"><span>Tradition</span></span></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+</div><div id="shopify-section-template--30266440450380__nymphai-footer" class="shopify-section"><footer class="footer">
+  <div class="footer__main footer__main--centered">
+    <a href="mailto:info@nymphaiscosmetics.com" class="footer__email" data-footer-text>
+      info@nymphaiscosmetics.com
+    </a>
+  </div><nav class="footer__nav" aria-label="Footer menu">
+    <ul class="footer__nav-row"><li><a href="pages/contatti">Contacts</a></li><li><a href="pages/informativa-sui-rimborsi">Refund Policy</a></li><li><a href="pages/termini-e-condizioni">Terms and Conditions</a></li><li><a href="pages/privacy-policy">Privacy Policy</a></li></ul>
+  </nav><div class="footer__bottom">
+    <span class="footer__copyright" data-footer-text>
+      © 2026 Nymphai Cosmetics is a brand of Aletheia Pharma - VAT ID 02145960437 - REA MC303620
+    </span>
+    <span class="footer__credits" data-footer-text>
+      Made with care by <a href="https://www.protocollicreativi.it/" title="Protocolli Creativi" target="_blank" rel="noopener noreferrer">Protocolli Creativi</a>
+    </span>
+  </div>
+</footer>
+
+
+</div>
+    </main>
+
+    <ul hidden>
+      <li id="a11y-refresh-page-message">Choosing a selection results in a full page refresh.</li>
+      <li id="a11y-new-window-message">Opens in a new window.</li>
+    </ul>
+
+    <script>
+      window.shopUrl = 'https://nymphaicosmetics.com';
+      window.routes = {
+        cart_add_url: '/cart/add',
+        cart_change_url: '/cart/change',
+        cart_update_url: '/cart/update',
+        cart_url: '/cart',
+        predictive_search_url: '/search/suggest',
+      };
+
+      window.cartStrings = {
+        error: `An error occurred while updating the cart. Please try again later.`,
+        quantityError: `You can only add [quantity] of this item to your cart.`,
+      };
+
+      window.variantStrings = {
+        addToCart: `Add to cart`,
+        soldOut: `Sold out`,
+        unavailable: `Unavailable`,
+        unavailable_with_option: `[value] - Unavailable`,
+      };
+
+      window.accessibilityStrings = {
+        imageAvailable: `Image [index] is now available in gallery view`,
+        shareSuccess: `Link copied to clipboard`,
+        pauseSlideshow: `Pause slideshow`,
+        playSlideshow: `Start slideshow`,
+      };
+    </script>
+
+    <!-- Language Switcher and Client-Side Translation Script -->
+    <script>
+      (function() {
+        var lang = localStorage.getItem("nymphai_lang") || (navigator.language || navigator.userLanguage).substring(0, 2) || "en";
+        if (lang !== "it" && lang !== "en") lang = "en";
+        document.documentElement.lang = lang;
+
+        // Redefine submit on localization forms to reload instead of POSTing to non-existent endpoint
+        document.querySelectorAll('form[action="/localization"]').forEach(function(form) {
+          form.submit = function() {
+            window.location.reload();
+          };
+        });
+
+        // Capture clicked language option and save to localStorage
+        document.querySelectorAll('.lang-menu__option, .lang-btn').forEach(function(btn) {
+          btn.addEventListener("click", function(e) {
+            var val = btn.value;
+            if (val) {
+              localStorage.setItem("nymphai_lang", val);
+            }
+          }, true); // useCapture = true
+        });
+
+        // Helper to update text content of a node while preserving child elements
+        function updateTextNode(element, newText) {
+          for (var i = 0; i < element.childNodes.length; i++) {
+            var node = element.childNodes[i];
+            if (node.nodeType === 3 && node.textContent.trim().length > 0) {
+              node.textContent = node.textContent.replace(node.textContent.trim(), newText);
+              return;
+            }
+          }
+        }
+
+        if (lang === "it") {
+          // Update title and metas
+          document.title = "Nymphai Cosmetics | Cosmesi con latte d'asina";
+          
+          var metaDesc = document.querySelector("meta[name='description']");
+          if (metaDesc) metaDesc.setAttribute("content", "Trattamenti skincare al latte d’asina, formule clinicamente testate, delicate per una pelle più morbida, nutrita e luminosa ogni giorno. Scopri la linea Dafne.");
+          
+          var ogTitle = document.querySelector("meta[property='og:title']");
+          if (ogTitle) ogTitle.setAttribute("content", "Nymphai Cosmetics | Cosmesi con latte d'asina");
+          
+          var ogDesc = document.querySelector("meta[property='og:description']");
+          if (ogDesc) ogDesc.setAttribute("content", "Trattamenti skincare al latte d’asina, formule clinicamente testate, delicate per una pelle più morbida, nutrita e luminosa ogni giorno. Scopri la linea Dafne.");
+          
+          var twTitle = document.querySelector("meta[name='twitter:title']");
+          if (twTitle) twTitle.setAttribute("content", "Nymphai Cosmetics | Cosmesi con latte d'asina");
+          
+          var twDesc = document.querySelector("meta[name='twitter:description']");
+          if (twDesc) twDesc.setAttribute("content", "Trattamenti skincare al latte d’asina, formule clinicamente testate, delicate per una pelle più morbida, nutrita e luminosa ogni giorno. Scopri la linea Dafne.");
+
+          // Update active states in language switcher
+          // Desktop lang switcher buttons
+          document.querySelectorAll('.lang-switcher .lang-btn').forEach(function(btn) {
+            if (btn.value === 'it') {
+              btn.classList.add('is-active');
+            } else {
+              btn.classList.remove('is-active');
+            }
+          });
+          // Mobile active indicator
+          var mobileActive = document.querySelector('.lang-menu__active');
+          if (mobileActive) {
+            mobileActive.innerHTML = 'IT <span class="lang-menu__arrow">\u25BE</span>';
+          }
+
+          // DOM Translations Map
+          var translations = {
+            "#dett-burger": { attr: "aria-label", value: "Apri menu" },
+            ".dett-nav__prodotti-btn": { text: "Prodotti" },
+            ".prodotti-dropdown__link[href*='hidra-lift']": { text_node: "Crema Viso Hidra Lift" },
+            ".prodotti-dropdown__link[href*='comfort']": { text_node: "Crema viso comfort" },
+            ".prodotti-dropdown__link[href*='illuminante']": { text_node: "Siero Viso Illuminante" },
+            ".prodotti-dropdown__linea": { text_node: "Linea Dafne" },
+            ".dett-nav__mobile-link": { attr: "aria-label", value: "Carrello" },
+            ".dett-hero__cart-link": { text_node: "Carrello" },
+            
+            // Menu overlay
+            ".dett-menu-overlay__links > li:nth-child(2) > .dett-menu-overlay__link": { text: "Prodotti" },
+            ".dett-menu-overlay__links > li:nth-child(4) > .dett-menu-overlay__link": { text: "Contatti" },
+            ".overlay-sub__link[href*='hidra-lift']": { text_node: "Crema Viso Hidra Lift" },
+            ".overlay-sub__link[href*='comfort']": { text_node: "Crema viso comfort" },
+            ".overlay-sub__link[href*='illuminante']": { text_node: "Siero Viso Illuminante" },
+            ".overlay-sub__linea": { text: "Linea Dafne\u00A0\u2192" },
+            ".dett-menu-overlay__about-text": { text: "Nymphai Cosmetics nasce dalla passione per la bellezza naturale. Formulazioni innovative con ingredienti selezionati per il benessere della pelle." },
+            ".dett-menu-overlay__contact .dett-menu-overlay__bottom-label": { text: "Contatti" },
+            
+            // Hero
+            ".slideshow-hero > h1.sr-only": { text: "Nymphai Cosmetics \u2014 Cosmetici al latte d'asina" },
+            
+            // Brand Section
+            ".brand__media-back img": { attr: "alt", value: "Linea completa prodotti Nymphai Cosmetics" },
+            ".brand__images img:nth-child(1)": { attr: "alt", value: "Rituale di bellezza ispirato a Dafne" },
+            ".brand__images img:nth-child(2)": { attr: "alt", value: "Latte d'asina" },
+            ".brand__images img:nth-child(3)": { attr: "alt", value: "Statua di Dafne ispirazione del brand" },
+            ".brand__images img:nth-child(4)": { attr: "alt", value: "Donne con pelle radiosa e naturale" },
+            ".brand__images img:nth-child(5)": { attr: "alt", value: "Texture cremosa dei prodotti Nymphai" },
+            ".brand__images img:nth-child(6)": { attr: "alt", value: "Prodotti cosmetici Nymphai Linea Dafne" },
+            ".brand__images img:nth-child(7)": { attr: "alt", value: "Capitello classico dettaglio architettonico" },
+            ".brand__images img:nth-child(8)": { attr: "alt", value: "Donna che applica crema viso naturale" },
+            ".brand__images img:nth-child(9)": { attr: "alt", value: "Crema viso texture setosa" },
+            ".brand__images img:nth-child(10)": { attr: "alt", value: "Fiori ingredienti naturali cosmesi" },
+            ".brand__cta span": { text: "Scopri la linea" },
+            
+            // Linea Story
+            ".linea-story__type": { html: "Dafne, il primo capitolo;<br>pelle che muta<br><span class=\"linea-story__expand\"><span class=\"linea-story__text-before\">con un</span><span class=\"linea-story__pill\"><span class=\"linea-story__pill-inner\" style=\"background-image: url(assets/images/dafne-bianco.webp);\"></span></span><span class=\"linea-story__text-after linea-story__anim\">gesto</span></span><br>quotidiano e rifiorisce." },
+            ".linea-story__copy p:nth-child(1)": { text: "La linea Dafne nasce come il primo capitolo di un rituale di trasformazione quotidiana. Una cosmesi clinicamente testata con formule clinicamente studiate per nutrire, rigenerare e proteggere la tua pelle nel tempo." },
+            ".linea-story__copy p:nth-child(2)": { text: "Il latte d'asina, cuore della formulazione, si unisce ad attivi scientificamente selezionati come collagene, acido ialuronico e vitamina E, per rispettare anche le pelli più sensibili e accompagnarle, giorno dopo giorno, verso una nuova fioritura." },
+            
+            // Prodotti slides
+            ".prodotti__slide:nth-child(1) .prodotti__label": { text: "Linea Dafne" },
+            ".prodotti__slide:nth-child(1) .prodotti__name": { text: "Crema Viso Comfort" },
+            ".prodotti__slide:nth-child(1) .prodotti__price": { text: "\u20AC32,90" },
+            ".prodotti__slide:nth-child(1) .prodotti__tagline": { text: "Crema Viso Latte d'Asina + Vitamina E" },
+            ".prodotti__slide:nth-child(1) .prodotti__desc": { text: "La Crema Viso Latte d'Asina + Vitamina E non è una semplice idratante: è un trattamento quotidiano completo che lavora su più livelli." },
+            ".prodotti__slide:nth-child(1) .prodotti__img-overlay": { attr: "aria-label", value: "Scopri Crema Viso Comfort" },
+            
+            ".prodotti__slide:nth-child(2) .prodotti__label": { text: "Linea Dafne" },
+            ".prodotti__slide:nth-child(2) .prodotti__name": { text: "Siero Viso Illuminante" },
+            ".prodotti__slide:nth-child(2) .prodotti__price": { text: "\u20AC35,90" },
+            ".prodotti__slide:nth-child(2) .prodotti__tagline": { text: "Il Siero Viso Illuminante DAFNE è il concentrato che dà energia e splendore all'incarnato" },
+            ".prodotti__slide:nth-child(2) .prodotti__desc": { text: "Il Siero Viso Illuminante DAFNE è il concentrato che dà energia e splendore all\u2019incarnato. Un trattamento leggero ma ricco, capace di uniformare, levigare e ..." },
+            ".prodotti__slide:nth-child(2) .prodotti__img-overlay": { attr: "aria-label", value: "Scopri Siero Viso Illuminante" },
+            
+            ".prodotti__slide:nth-child(3) .prodotti__label": { text: "Linea Dafne" },
+            ".prodotti__slide:nth-child(3) .prodotti__name": { text: "Crema Viso Hidra Lift" },
+            ".prodotti__slide:nth-child(3) .prodotti__price": { text: "\u20AC37,90" },
+            ".prodotti__slide:nth-child(3) .prodotti__tagline": { text: "Crema Viso latte d'asina + acido ialuronico + collagene " },
+            ".prodotti__slide:nth-child(3) .prodotti__desc": { text: "Il trattamento pensato per chi desidera una pelle visibilmente più idratata, compatta e radiosa. Combina la delicatezza del latte d\u2019asina con la forza di due..." },
+            ".prodotti__slide:nth-child(3) .prodotti__img-overlay": { attr: "aria-label", value: "Scopri Crema Viso Hidra Lift" },
+            
+            ".prodotti__preview[data-slide='0'] img": { attr: "alt", value: "Crema Viso Comfort" },
+            ".prodotti__preview[data-slide='0'] .prodotti__preview-label": { text: "Crema Viso" },
+            ".prodotti__preview[data-slide='1'] img": { attr: "alt", value: "Siero Viso Illuminante" },
+            ".prodotti__preview[data-slide='1'] .prodotti__preview-label": { text: "Siero Viso" },
+            ".prodotti__preview[data-slide='2'] img": { attr: "alt", value: "Crema Viso Hidra Lift" },
+            ".prodotti__preview[data-slide='2'] .prodotti__preview-label": { text: "Crema Viso" },
+            
+            // Lines Grid
+            ".lines-grid__row--1 .lines-grid__text:nth-child(1) span": { text: "Cosmesi" },
+            ".lines-grid__row--1 .lines-grid__text:nth-child(2) span": { text: "clinicamente" },
+            ".lines-grid__row--1 .lines-grid__text:nth-child(4) span": { text: "testata" },
+            ".lines-grid__row--2 .lines-grid__text:nth-child(2) span": { text: "Formule" },
+            ".lines-grid__row--2 .lines-grid__text:nth-child(3) span": { text: "performanti" },
+            ".lines-grid__row--3 .lines-grid__text:nth-child(1) span": { text: "Latte" },
+            ".lines-grid__row--3 .lines-grid__text:nth-child(3) span": { text: "d'asina" },
+            
+            // Lines Panels
+            ".lines-content:nth-of-type(1) .lines-content__title .lines-oh:nth-of-type(1) span": { text: "Cosmesi" },
+            ".lines-content:nth-of-type(1) .lines-content__title .lines-oh:nth-of-type(2) span": { text: "Clinicamente Testata" },
+            ".lines-content:nth-of-type(1) .lines-content__desc span span": { text: "L'efficacia dei nostri trattamenti \u00E8 garantita da rigorosi test clinici e patch test su pelli sensibili. Una sicurezza scientifica che trasforma ogni rituale di bellezza in un gesto di puro benessere consapevole." },
+            ".lines-content:nth-of-type(1) .lines-content__back": { attr: "aria-label", value: "Torna indietro" },
+            ".lines-content:nth-of-type(1) .lines-content__meta-text:nth-of-type(1) span span": { text: "Sicurezza" },
+            ".lines-content:nth-of-type(1) .lines-content__meta-text:nth-of-type(2) span span": { text: "Qualità Certificata" },
+            
+            ".lines-content:nth-of-type(2) .lines-content__title .lines-oh:nth-of-type(1) span": { text: "Formule" },
+            ".lines-content:nth-of-type(2) .lines-content__title .lines-oh:nth-of-type(2) span": { text: "Performanti" },
+            ".lines-content:nth-of-type(2) .lines-content__desc span span": { text: "Ricerca e innovazione si fondono in texture leggere e setose, arricchite con Collagene, Acido Ialuronico e Vitamina E. Una sinergia di attivi studiata per rigenerare la pelle e contrastare i segni del tempo." },
+            ".lines-content:nth-of-type(2) .lines-content__back": { attr: "aria-label", value: "Torna indietro" },
+            ".lines-content:nth-of-type(2) .lines-content__meta-text:nth-of-type(1) span span": { text: "Efficacia" },
+            ".lines-content:nth-of-type(2) .lines-content__meta-text:nth-of-type(2) span span": { text: "Risultati Visibili" },
+            ".lines-content:nth-of-type(2) .lines-content__meta-text:nth-of-type(3) span span": { text: "Innovazione" },
+            
+            ".lines-content:nth-of-type(3) .lines-content__title .lines-oh:nth-of-type(1) span": { text: "Latte" },
+            ".lines-content:nth-of-type(3) .lines-content__title .lines-oh:nth-of-type(2) span": { text: "d'Asina" },
+            ".lines-content:nth-of-type(3) .lines-content__desc span span": { text: "Oro bianco della cosmesi, il latte d'asina \u00E8 il cuore pulsante delle nostre formule. Un ingrediente ancestrale, ricco di vitamine e nutrienti, che dona alla pelle un'idratazione profonda e una luminosità senza tempo." },
+            ".lines-content:nth-of-type(3) .lines-content__back": { attr: "aria-label", value: "Torna indietro" },
+            ".lines-content:nth-of-type(3) .lines-content__meta-text:nth-of-type(1) span span": { text: "Naturale" },
+            ".lines-content:nth-of-type(3) .lines-content__meta-text:nth-of-type(2) span span": { text: "Ingrediente Prezioso" },
+            ".lines-content:nth-of-type(3) .lines-content__meta-text:nth-of-type(3) span span": { text: "Tradizione" },
+            
+            // Footer
+            ".footer__nav": { attr: "aria-label", value: "Menu footer" },
+            ".footer__nav-row li:nth-child(1) a": { text: "Contatti" },
+            ".footer__nav-row li:nth-child(2) a": { text: "Informativa su resi e rimborsi" },
+            ".footer__nav-row li:nth-child(3) a": { text: "Termini e condizioni" },
+            ".footer__copyright": { text_node: "\u00A9 2026 Nymphai Cosmetics \u00E8 un brand di Aletheia Pharma -  P. IVA 02145960437 - REA MC303620" },
+            
+            // Accessibility
+            "#a11y-refresh-page-message": { text: "Scegliendo una selezione si ottiene un aggiornamento completo della pagina." },
+            "#a11y-new-window-message": { text: "Si apre in una nuova finestra." }
+          };
+
+          // Apply translations
+          for (var selector in translations) {
+            var val = translations[selector];
+            var elements = document.querySelectorAll(selector);
+            elements.forEach(function(element) {
+              if (val.text !== undefined) {
+                element.textContent = val.text;
+              } else if (val.html !== undefined) {
+                element.innerHTML = val.html;
+              } else if (val.attr !== undefined) {
+                element.setAttribute(val.attr, val.value);
+              } else if (val.text_node !== undefined) {
+                updateTextNode(element, val.text_node);
+              }
+            });
+          }
+
+          // Slide headings by index (prevents SplitType issues)
+          var leftHeadings = document.querySelectorAll("[data-slideshow='slide-left-heading']");
+          if (leftHeadings[0]) leftHeadings[0].textContent = "Siero Viso";
+          if (leftHeadings[1]) leftHeadings[1].textContent = "Crema Viso";
+          if (leftHeadings[2]) leftHeadings[2].textContent = "Crema Viso";
+
+          var rightHeadings = document.querySelectorAll("[data-slideshow='slide-right-heading']");
+          if (rightHeadings[0]) rightHeadings[0].textContent = "Illuminante";
+          if (rightHeadings[1]) rightHeadings[1].textContent = "Hidra Lift";
+          if (rightHeadings[2]) rightHeadings[2].textContent = "Comfort";
+
+          // Slide images alt
+          var leftImages = document.querySelectorAll("[data-slideshow='slide-left-wrap'] img");
+          if (leftImages[0]) leftImages[0].setAttribute("alt", "Siero Viso Illuminante Nymphai");
+          if (leftImages[1]) leftImages[1].setAttribute("alt", "Donna matura con pelle curata");
+          if (leftImages[2]) leftImages[2].setAttribute("alt", "Crema Viso Comfort Nymphai");
+
+          var rightImages = document.querySelectorAll("[data-slideshow='slide-right-wrap'] img");
+          if (rightImages[0]) rightImages[0].setAttribute("alt", "Donna con pelle luminosa");
+          if (rightImages[1]) rightImages[1].setAttribute("alt", "Crema Viso Hidra Lift Nymphai");
+          if (rightImages[2]) rightImages[2].setAttribute("alt", "Comfort");
+
+          // Translate global JS strings
+          window.cartStrings = {
+            error: `Si \u00E8 verificato un errore durante l'aggiornamento del carrello. Riprova pi\u00F9 tardi.`,
+            quantityError: `Puoi aggiungere soltanto [quantity] di questo articolo al tuo carrello.`,
+          };
+
+          window.variantStrings = {
+            addToCart: `Aggiungi al carrello`,
+            soldOut: `Esaurito`,
+            unavailable: `Non disponibile`,
+            unavailable_with_option: `[value] - Non disponibile`,
+          };
+
+          window.accessibilityStrings = {
+            imageAvailable: `L'immagine [index] \u00E8 ora disponibile in visualizzazione galleria`,
+            shareSuccess: `Link copiato negli appunti`,
+            pauseSlideshow: `Metti in pausa presentazione`,
+            playSlideshow: `Avvia presentazione`,
+          };
+        }
+      })();
+    </script>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true">
+      <span class="scroll-progress__pct"></span>
+      <div class="scroll-progress__bars"></div>
+    </div><!-- Nymphai CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/Observer.min.js" defer crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/CustomEase.min.js" defer crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/Flip.min.js" defer crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/Draggable.min.js" defer crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js" defer crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer crossorigin="anonymous"></script>
+
+    <!-- Nymphai JS for page --><script src="assets/js/main.js?v=1.0.1" defer></script>
+      <script src="assets/js/scroll-progress.js" defer></script>
+      <script type="module" src="assets/js/linee-spline.js"></script><!-- Cart count — updates .dett-cart-count with the Shopify cart total -->
+    <script>
+      function updateCartCount(count) {
+        document.querySelectorAll('.dett-cart-count').forEach(function(el) {
+          el.textContent = count > 0 ? count : '';
+          if (count > 0) {
+            el.classList.add('has-items');
+          } else {
+            el.classList.remove('has-items');
+          }
+        });
+      }
+      updateCartCount(0);
+      window.__updateCartCount = updateCartCount;
+    </script>
+
+    <!-- Prodotti dropdown toggle -->
+    <script>
+      (function () {
+        var wrap = document.querySelector('.dett-nav__prodotti-wrap');
+        var btn  = wrap && wrap.querySelector('.dett-nav__prodotti-btn');
+        var panel = wrap && wrap.querySelector('.prodotti-dropdown');
+        if (!wrap || !btn || !panel) return;
+
+        function open() {
+          wrap.classList.add('is-open');
+          btn.setAttribute('aria-expanded', 'true');
+          panel.setAttribute('aria-hidden', 'false');
+          panel.removeAttribute('inert');
+        }
+        function close() {
+          wrap.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+          panel.setAttribute('aria-hidden', 'true');
+          panel.setAttribute('inert', '');
+        }
+
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          wrap.classList.contains('is-open') ? close() : open();
+        });
+
+        document.addEventListener('click', function (e) {
+          if (!wrap.contains(e.target)) close();
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') close();
+        });
+      })();
+    </script>
+
+    <!-- Global Redirect to Demo.html for unconfigured pages/links -->
+    <script>
+      (function() {
+        document.addEventListener('click', function(e) {
+          const target = e.target.closest('a, button');
+          if (!target) return;
+
+          if (target.tagName.toLowerCase() === 'a') {
+            const href = target.getAttribute('href');
+            
+            // For logo and Home links with empty/anchor hrefs, ensure they go to index.html
+            if (!href || href === '#') {
+              if (target.classList.contains('dett-nav__logo') || target.textContent.trim().toLowerCase() === 'home') {
+                e.preventDefault();
+                window.location.href = 'index.html';
+                return;
+              }
+              // Other dummy links go to Demo.html
+              e.preventDefault();
+              window.location.href = 'Demo.html';
+              return;
+            }
+
+            // Normal behavior for mailto, tel, external, or valid local files
+            if (href.startsWith('mailto:') || href.startsWith('tel:') || href.startsWith('http') || href.startsWith('#')) {
+              return;
+            }
+
+            if (href === 'index.html' || href === 'Demo.html' || href === '/') {
+              return;
+            }
+
+            // Redirect any unconfigured relative pages (like products/*, pages/*, cart) to Demo.html
+            e.preventDefault();
+            window.location.href = 'Demo.html';
+          }
+        });
+      })();
+    </script>
+  
+</body>
+
+</html>
